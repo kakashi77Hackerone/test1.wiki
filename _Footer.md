@@ -1,1 +1,21 @@
-NaN
+[^1]: footnote 1
+[^2]: footnote 2
+[^3]: footnote 3
+[^4]: footnote 4
+[^5]: footnote 5
+[^6]: footnote 6
+[^7]: footnote 7
+[^8]: footnote 8
+[^9]: footnote 9
+[^10]: footnote 10
+
+Text with footnote[^1].
+Text with footnote[^2].
+Text with footnote[^3].
+Text with footnote[^4].
+Text with footnote[^5].
+Text with footnote[^6].
+Text with footnote[^7].
+Text with footnote[^8].
+Text with footnote[^9].
+Text with footnote[^10].
